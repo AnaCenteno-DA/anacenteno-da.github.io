@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ana Centeno – Data Analyst & IT Trainer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      line-height: 1.6;
+      color: #333;
+      background: #f7f7f7;
+    }
+    header {
+      background: #004080;
+      color: white;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      flex-grow: 1;
+    }
+    nav.main-nav {
+      margin-top: 0.5rem;
+      flex-grow: 1;
+    }
+    nav.main-nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 1.2rem;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    nav.main-nav a:hover {
+      text-decoration: underline;
+    }
+    nav.lang-switch {
+      margin-left: auto;
+    }
+    nav.lang-switch button {
+      background: #0066cc;
+      border: none;
+      color: white;
+      font-weight: bold;
+      padding: 0.3rem 0.8rem;
+      margin-left: 0.5rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    nav.lang-switch button:hover {
+      background: #004080;
+    }
+    section {
+      position: relative;
+      padding: 2rem;
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 6px;
+      scroll-margin-top: 70px;
+    }
+    h2 {
+      color: #004080;
+      border-bottom: 3px solid #004080;
+      padding-bottom: 0.3rem;
+      margin-bottom: 1rem;
+    }
+    ul {
+      list-style-type: disc;
+      margin-left: 2rem;
+    }
+    blockquote {
+      font-style: italic;
+      border-left: 4px solid #004080;
+      margin: 1rem 0;
+      padding-left: 1rem;
+      color: #555;
+    }
+    blockquote footer {
+      font-style: normal;
+      font-weight: bold;
+      color: #333;
+      margin-top: 0.3rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 2rem;
+    }
+    @media(max-width: 600px) {
+      nav.main-nav a {
+        display: block;
+        margin: 0.5rem 0;
+      }
+      nav.lang-switch {
+        margin-top: 1rem;
+        width: 100%;
+        text-align: right;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Ana Centeno – Analyste de données & Formatrice informatique</h1>
+  <nav class="main-nav">
+    <!-- Enlaces Francés -->
+    <a href="#presentation-fr" class="lang-fr" data-lang="fr">Accueil</a>
+    <a href="#services-fr" class="lang-fr" data-lang="fr">Services</a>
+    <a href="#portfolio-fr" class="lang-fr" data-lang="fr">Portefeuille</a>
+    <a href="#testimonials-fr" class="lang-fr" data-lang="fr">Commentaires</a>
+    <a href="#contact-fr" class="lang-fr" data-lang="fr">Contact</a>
+
+    <!-- Enlaces Inglés -->
+    <a href="#presentation-en" class="lang-en" data-lang="en" style="display:none;">Home</a>
+    <a href="#services-en" class="lang-en" data-lang="en" style="display:none;">Services</a>
+    <a href="#portfolio-en" class="lang-en" data-lang="en" style="display:none;">Portfolio</a>
+    <a href="#testimonials-en" class="lang-en" data-lang="en" style="display:none;">Testimonials</a>
+    <a href="#contact-en" class="lang-en" data-lang="en" style="display:none;">Contact</a>
+  </nav>
+  <nav class="lang-switch" aria-label="Language switcher">
+    <button onclick="setLanguage('fr')">Français</button>
+    <button onclick="setLanguage('en')">English</button>
+  </nav>
+</header>
+
+<!-- Secciones francés -->
+<section id="presentation-fr" class="lang-fr">
+  <h2>Présentation</h2>
+  <p>Bonjour! Je suis Ana Centeno, analyste de données et formatrice informatique indépendante basée à Québec. J’aide les petites entreprises et les organisations à exploiter leurs données et améliorer leurs compétences en informatique.</p>
+  <p>Avec plusieurs années d'expérience dans le domaine, je propose des solutions adaptées aux besoins spécifiques de chaque client, alliant analyse rigoureuse et pédagogie claire.</p>
+</section>
+
+<section id="services-fr" class="lang-fr">
+  <h2>Services</h2>
+  <ul>
+    <li>Analyse et visualisation de données (Power BI, Excel, Tableau)</li>
+    <li>Formation informatique de base (Excel, outils bureautiques)</li>
+    <li>Tests fonctionnels et assurance qualité de logiciels</li>
+  </ul>
+  <p>Je m’engage à fournir des formations personnalisées et des analyses approfondies qui facilitent la prise de décision stratégique.</p>
+</section>
+
+<section id="portfolio-fr" class="lang-fr">
+  <h2>Portefeuille de projets</h2>
+  <p>Voici quelques exemples de projets réalisés :</p>
+  <ul>
+    <li><strong>Tableau de bord des ventes :</strong> Analyse interactive pour une PME locale qui a permis d'augmenter la visibilité des performances commerciales.</li>
+    <li><strong>Atelier Excel :</strong> Formation donnée à un groupe de migrants pour améliorer leurs compétences informatiques de base et faciliter leur intégration professionnelle.</li>
+    <li><strong>Test de site web :</strong> Evaluation fonctionnelle et rapport de bugs pour une startup en pleine croissance, assurant la qualité avant le lancement.</li>
+  </ul>
+</section>
+
+<section id="testimonials-fr" class="lang-fr">
+  <h2>Commentaires de clients</h2>
+  <blockquote>
+    <p>"Ana a grandement amélioré nos tableaux de bord et a rendu l'analyse des données accessible à toute notre équipe."</p>
+    <footer>— Marie Dupont, PME locale</footer>
+  </blockquote>
+  <blockquote>
+    <p>"Sa formation en Excel a été très claire et utile pour notre personnel."</p>
+    <footer>— Jean Martin, Association communautaire</footer>
+  </blockquote>
+  <blockquote>
+    <p>"Professionnelle, attentive et toujours disponible pour répondre à nos questions."</p>
+    <footer>— Sophie Tremblay, Startup technologique</footer>
+  </blockquote>
+</section>
+
+<section id="contact-fr" class="lang-fr">
+  <h2>Contact</h2>
+  <p>Vous pouvez me joindre par les moyens suivants :</p>
+  <ul>
+    <li><strong>Courriel :</strong> <a href="mailto:centenoaj@outlook.com">centenoaj@outlook.com</a></li>
+    <li><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/ana-centeno-baltazar/" target="_blank">Ana Centeno</a></li>
+  </ul>
+</section>
+
+<!-- Secciones inglés -->
+<section id="presentation-en" class="lang-en" style="display:none;">
+  <h2>Presentation</h2>
+  <p>Hello! I am Ana Centeno, an independent data analyst and IT trainer based in Quebec. I help small businesses and organizations leverage their data and improve their IT skills.</p>
+  <p>With several years of experience in the field, I provide tailored solutions that combine rigorous analysis with clear teaching.</p>
+</section>
+
+<section id="services-en" class="lang-en" style="display:none;">
+  <h2>Services</h2>
+  <ul>
+    <li>Data analysis and visualization (Power BI, Excel, Tableau)</li>
+    <li>Basic IT training (Excel, office tools)</li>
+    <li>Functional testing and software quality assurance</li>
+  </ul>
+  <p>I am committed to delivering personalized training and in-depth analyses that facilitate strategic decision-making.</p>
+</section>
+
+<section id="portfolio-en" class="lang-en" style="display:none;">
+  <h2>Project Portfolio</h2>
+  <p>Here are some examples of completed projects:</p>
+  <ul>
+    <li><strong>Sales Dashboard:</strong> Interactive analysis for a local SME that increased visibility of commercial performance.</li>
+    <li><strong>Excel Workshop:</strong> Training provided to a migrant group to improve basic IT skills and support their professional integration.</li>
+    <li><strong>Website Testing:</strong> Functional evaluation and bug reporting for a growing startup, ensuring quality before launch.</li>
+  </ul>
+</section>
+
+<section id="testimonials-en" class="lang-en" style="display:none;">
+  <h2>Client Testimonials</h2>
+  <blockquote>
+    <p>"Ana greatly improved our dashboards and made data analysis accessible to our entire team."</p>
+    <footer>— Marie Dupont, Local SME</footer>
+  </blockquote>
+  <blockquote>
+    <p>"Her Excel training was very clear and useful for our staff."</p>
+    <footer>— Jean Martin, Community Association</footer>
+  </blockquote>
+  <blockquote>
+    <p>"Professional, attentive and always available to answer our questions."</p>
+    <footer>— Sophie Tremblay, Tech Startup</footer>
+  </blockquote>
+</section>
+
+<section id="contact-en" class="lang-en" style="display:none;">
+  <h2>Contact</h2>
+  <p>You can reach me through the following methods:</p>
+  <ul>
+    <li><strong>Email:</strong> <a href="mailto:centenoaj@outlook.com">centenoaj@outlook.com</a></li>
+    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ana-centeno-baltazar/" target="_blank">Ana Centeno</a></li>
+  </ul>
+</section>
+
+<footer>
+  &copy; 2025 Ana Centeno. Tous droits réservés.
+</footer>
+
+<script>
+  function setLanguage(lang) {
+    // Mostrar secciones del idioma seleccionado
+    document.querySelectorAll('.lang-fr').forEach(el => {
+      el.style.display = (lang === 'fr') ? 'block' : 'none';
+    });
+    document.querySelectorAll('.lang-en').forEach(el => {
+      el.style.display = (lang === 'en') ? 'block' : 'none';
+    });
+
+    // Mostrar solo los links del idioma activo en la barra de navegación
+    document.querySelectorAll('nav.main-nav a.lang-fr').forEach(el => {
+      el.style.display = (lang === 'fr') ? 'inline-block' : 'none';
+    });
+    document.querySelectorAll('nav.main-nav a.lang-en').forEach(el => {
+      el.style.display = (lang === 'en') ? 'inline-block' : 'none';
+    });
+  }
+
+  // No activar idioma al cargar, espera a que el usuario seleccione
+
+  // Manejar clics en enlaces para cambiar idioma y hacer scroll suave
+  document.querySelectorAll('nav.main-nav a').forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href').substring(1);
+      const lang = this.dataset.lang;
+
+      setLanguage(lang);
+
+      setTimeout(() => {
+        const targetElement = document.getElementById(targetId);
+        if(targetElement) {
+          targetElement.scrollIntoView({ behavior: 'smooth' });
+        }
+      }, 100);
+    });
+  });
+</script>
+
+</body>
+</html>
